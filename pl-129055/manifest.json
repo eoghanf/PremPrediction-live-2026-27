@@ -1,0 +1,253 @@
+{
+  "committed_at": "2026-12-05T08:00:24Z",
+  "fixture_id": "pl-129055",
+  "fixtures": [
+    {
+      "away_team_id": "MCI",
+      "competition": "PL",
+      "fixture_id": "pl-129055",
+      "home_team_id": "BRE",
+      "kickoff_utc": "2026-12-05T20:00:00Z",
+      "matchday": 14,
+      "season": "2026-27",
+      "venue": "Gtech Community Stadium"
+    }
+  ],
+  "manifests": [
+    {
+      "beacon_round": 2049645,
+      "beacon_value": "C0C2D3373957398CAFEF7B01C9D2066E31CDE16B4331DF3B5B9F3B454B599F6218D2AA81A00A1FFB60997E6EC33B7766ADA2634D8C66976029132593F36C2B15",
+      "doc_refs_json": "[{\"doc_hash\": \"e96df8d6cf6fed3b40a442a07a84811f8bdf30fb6fde9a130eec85642f1090c1\", \"team_id\": \"BRE\"}, {\"doc_hash\": \"e10086e8a9bda61c692d147612e0c50dc518bc85bb4e9df16ea686f194a4a922\", \"team_id\": \"MCI\"}, {\"doc_hash\": \"bdbadd968fbffb1089261f3360ecf3f48a397ed2fbe5be1c8bdd991aebbd4e92\", \"team_id\": \"ARS\"}, {\"doc_hash\": \"6cdd7a5155281cfdf19825a0b7a3f0bf59182d84aa989a55e0186a0fdd7a9e9c\", \"team_id\": \"AVL\"}, {\"doc_hash\": \"063bddc50b6452875f70d1720ffad22b5cca3966cef9d98161c631893bec7b03\", \"team_id\": \"BHA\"}, {\"doc_hash\": \"96c36e9e3223f25d826f0abcf40370350e2cab39caa8c0ab83632bd295e14d03\", \"team_id\": \"EVE\"}, {\"doc_hash\": \"4b66a4d8e827a03b8dd9c30cef3e5f679ff0442c015fe82818587f36b539ab89\", \"team_id\": \"FUL\"}, {\"doc_hash\": \"8266d891e9ee46da84c9c9f0309655432c10020f34839bbd0245bd55554aad1e\", \"team_id\": \"HUL\"}, {\"doc_hash\": \"efdc684401ccfc87689871c5029869c8a9f3249ba0f903f41826dd5631cc77d8\", \"team_id\": \"IPS\"}, {\"doc_hash\": \"ee778f509244dbe1131b7afd3349e87e1f75e4fd0bc0ef9af9cd252246cb4b1a\", \"team_id\": \"LEE\"}, {\"doc_hash\": \"b17fca4266b07a1e6a581051a54565faf8b9a857ba698b43043a6a3e401ac0aa\", \"team_id\": \"LIV\"}, {\"doc_hash\": \"b7e55643386bc7f890c2ed21f4f46d1ef251c96cacf893482689c0585fd1ad9f\", \"team_id\": \"MUN\"}, {\"doc_hash\": \"0651530484578d21be7d3c9df6363dbe238f6945063b70cb67f6c960e4a76c45\", \"team_id\": \"NFO\"}]",
+      "fixture_id": "pl-129055",
+      "freeze_time": "2026-12-04T20:00:29Z",
+      "league_doc_hash": "0073c3529bd9ded827f57597ad8d85dbb99565a7280061697624448499180714",
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "storage_ref": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8"
+    }
+  ],
+  "matchday_key": "PL:2026-27:14",
+  "merkle_leaves": [
+    {
+      "leaf_index": 0,
+      "path_json": "[{\"sibling\": \"be464fc4919fab9ff699484ccb17d002a72cfeee63ae7559df8cb0e32670f6a7\", \"side\": \"R\"}, {\"sibling\": \"2239f2d9dc0a0ceb667546235dd9c933bbfd9029dd28fc9e2fc5c72b758a5a52\", \"side\": \"R\"}, {\"sibling\": \"2d771a7a7c14ae8e57079da76863fa1294801b08562b9571a60890b8bf6c1d05\", \"side\": \"R\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "17bc67514416b68dc94c932d68cef845ff5e71ab1ee92f28886b062b282a650e"
+    },
+    {
+      "leaf_index": 1,
+      "path_json": "[{\"sibling\": \"17bc67514416b68dc94c932d68cef845ff5e71ab1ee92f28886b062b282a650e\", \"side\": \"L\"}, {\"sibling\": \"2239f2d9dc0a0ceb667546235dd9c933bbfd9029dd28fc9e2fc5c72b758a5a52\", \"side\": \"R\"}, {\"sibling\": \"2d771a7a7c14ae8e57079da76863fa1294801b08562b9571a60890b8bf6c1d05\", \"side\": \"R\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "be464fc4919fab9ff699484ccb17d002a72cfeee63ae7559df8cb0e32670f6a7"
+    },
+    {
+      "leaf_index": 2,
+      "path_json": "[{\"sibling\": \"e93d0ceaf363b092fc62e0a6e562dc892732d8c452f56ea063e5fa68eb709784\", \"side\": \"R\"}, {\"sibling\": \"8cab1e9cda9e3977192b10d4afd8d2cd67d9f9bca09c897bef404de7428fc3e0\", \"side\": \"L\"}, {\"sibling\": \"2d771a7a7c14ae8e57079da76863fa1294801b08562b9571a60890b8bf6c1d05\", \"side\": \"R\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "2f8f4b9d9bd60a889202221763a761b48122bb8d8490cbb82e789c6681397df8"
+    },
+    {
+      "leaf_index": 3,
+      "path_json": "[{\"sibling\": \"2f8f4b9d9bd60a889202221763a761b48122bb8d8490cbb82e789c6681397df8\", \"side\": \"L\"}, {\"sibling\": \"8cab1e9cda9e3977192b10d4afd8d2cd67d9f9bca09c897bef404de7428fc3e0\", \"side\": \"L\"}, {\"sibling\": \"2d771a7a7c14ae8e57079da76863fa1294801b08562b9571a60890b8bf6c1d05\", \"side\": \"R\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "e93d0ceaf363b092fc62e0a6e562dc892732d8c452f56ea063e5fa68eb709784"
+    },
+    {
+      "leaf_index": 4,
+      "path_json": "[{\"sibling\": \"7d0e28d1973a153c4fc35d11559a4dd64f24c8eaba064c14d06cd7f1833908f2\", \"side\": \"R\"}, {\"sibling\": \"ebba3ae9f3e0c9c51194469c00c2d75be79db2397d4120a5822656e141125091\", \"side\": \"R\"}, {\"sibling\": \"59a61ad19d95f3a58995f25655c9203769842fd5584ee0a44c1873ed85ed6edc\", \"side\": \"L\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "e68d52fab828342f6445e57b39cf386791f3ffd2c3f3a7a2bef2d4110e04b5ec"
+    },
+    {
+      "leaf_index": 5,
+      "path_json": "[{\"sibling\": \"e68d52fab828342f6445e57b39cf386791f3ffd2c3f3a7a2bef2d4110e04b5ec\", \"side\": \"L\"}, {\"sibling\": \"ebba3ae9f3e0c9c51194469c00c2d75be79db2397d4120a5822656e141125091\", \"side\": \"R\"}, {\"sibling\": \"59a61ad19d95f3a58995f25655c9203769842fd5584ee0a44c1873ed85ed6edc\", \"side\": \"L\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "7d0e28d1973a153c4fc35d11559a4dd64f24c8eaba064c14d06cd7f1833908f2"
+    },
+    {
+      "leaf_index": 6,
+      "path_json": "[{\"sibling\": \"bc144062498fa6b6e937feeb44e8dacf0372028acc7e2dba3d9e9f1b0815ec4f\", \"side\": \"R\"}, {\"sibling\": \"8e48c9476e32d24baeed8dfadbdcceef80e9021c34a15c92f59cd0515ce296af\", \"side\": \"L\"}, {\"sibling\": \"59a61ad19d95f3a58995f25655c9203769842fd5584ee0a44c1873ed85ed6edc\", \"side\": \"L\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "cff5a70137b2e77ecb64634d71a69c040e304216105d33d372a92cb05e1e11cd"
+    },
+    {
+      "leaf_index": 7,
+      "path_json": "[{\"sibling\": \"cff5a70137b2e77ecb64634d71a69c040e304216105d33d372a92cb05e1e11cd\", \"side\": \"L\"}, {\"sibling\": \"8e48c9476e32d24baeed8dfadbdcceef80e9021c34a15c92f59cd0515ce296af\", \"side\": \"L\"}, {\"sibling\": \"59a61ad19d95f3a58995f25655c9203769842fd5584ee0a44c1873ed85ed6edc\", \"side\": \"L\"}, {\"sibling\": \"fc3d1f5e2dd226d56ab6687e2e344e8a86097788e012a8c97fa3a36a57879159\", \"side\": \"R\"}]",
+      "prediction_hash": "bc144062498fa6b6e937feeb44e8dacf0372028acc7e2dba3d9e9f1b0815ec4f"
+    },
+    {
+      "leaf_index": 8,
+      "path_json": "[{\"sibling\": \"850b2b24556fc636e04de6152ec24c3603ca0d1687a534768274f23465b87802\", \"side\": \"R\"}, {\"sibling\": \"786259f5f25a34c72bf7a88df9ad762f33f3574380e6b1328e1e38ca9b3282fa\", \"side\": \"R\"}, {\"sibling\": \"61a7f03d5f03ef63e755dd9fa2cca080f85963443b6e7046bd420bf6207e891a\", \"side\": \"R\"}, {\"sibling\": \"f2051cbafcd8837a06debcf8d9913578661037efdd0faf60e4d6d43e0010bdb5\", \"side\": \"L\"}]",
+      "prediction_hash": "5e27d5221c3669616ff95ffb2b478881e4c7d1af89d16991c89ab17d8a7be38e"
+    },
+    {
+      "leaf_index": 9,
+      "path_json": "[{\"sibling\": \"5e27d5221c3669616ff95ffb2b478881e4c7d1af89d16991c89ab17d8a7be38e\", \"side\": \"L\"}, {\"sibling\": \"786259f5f25a34c72bf7a88df9ad762f33f3574380e6b1328e1e38ca9b3282fa\", \"side\": \"R\"}, {\"sibling\": \"61a7f03d5f03ef63e755dd9fa2cca080f85963443b6e7046bd420bf6207e891a\", \"side\": \"R\"}, {\"sibling\": \"f2051cbafcd8837a06debcf8d9913578661037efdd0faf60e4d6d43e0010bdb5\", \"side\": \"L\"}]",
+      "prediction_hash": "850b2b24556fc636e04de6152ec24c3603ca0d1687a534768274f23465b87802"
+    }
+  ],
+  "merkle_root": "6374666834fd78fb58c34204e8ba9435a50634864914aa6a3cf429b10d1dc8e0",
+  "mode": "live",
+  "predictions": [
+    {
+      "created_at": "2026-12-04T20:00:31Z",
+      "fixture_id": "pl-129055",
+      "id": 1385,
+      "k_requested": 1,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": null,
+      "model_id": "baseline/b1-uniform",
+      "n_valid_samples": 1,
+      "p_away": 0.3333333333333333,
+      "p_draw": 0.3333333333333333,
+      "p_home": 0.3333333333333333,
+      "prediction_hash": "17bc67514416b68dc94c932d68cef845ff5e71ab1ee92f28886b062b282a650e",
+      "status": "ok"
+    },
+    {
+      "created_at": "2026-12-04T20:00:31Z",
+      "fixture_id": "pl-129055",
+      "id": 1386,
+      "k_requested": 1,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": null,
+      "model_id": "baseline/b2-home",
+      "n_valid_samples": 1,
+      "p_away": 0.31797752808988766,
+      "p_draw": 0.26292134831460673,
+      "p_home": 0.4191011235955056,
+      "prediction_hash": "be464fc4919fab9ff699484ccb17d002a72cfeee63ae7559df8cb0e32670f6a7",
+      "status": "ok"
+    },
+    {
+      "created_at": "2026-12-04T20:00:46Z",
+      "fixture_id": "pl-129055",
+      "id": 1387,
+      "k_requested": 1,
+      "lambda_away": 0.751648188982053,
+      "lambda_home": 0.9056075308874149,
+      "manifest_hash": null,
+      "model_id": "baseline/b3-clubelo",
+      "n_valid_samples": 1,
+      "p_away": 0.31,
+      "p_draw": 0.24,
+      "p_home": 0.45,
+      "prediction_hash": "2f8f4b9d9bd60a889202221763a761b48122bb8d8490cbb82e789c6681397df8",
+      "status": "ok"
+    },
+    {
+      "created_at": "2026-12-04T20:01:03Z",
+      "fixture_id": "pl-129055",
+      "id": 1388,
+      "k_requested": 1,
+      "lambda_away": 1.5968763809609783,
+      "lambda_home": 1.4043828028049576,
+      "manifest_hash": null,
+      "model_id": "baseline/b4-dixonceoles",
+      "n_valid_samples": 1,
+      "p_away": 0.4111924296996448,
+      "p_draw": 0.26214101268838896,
+      "p_home": 0.3266665576119663,
+      "prediction_hash": "e93d0ceaf363b092fc62e0a6e562dc892732d8c452f56ea063e5fa68eb709784",
+      "status": "ok"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1425,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/deepseek/deepseek-v4-flash",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "e68d52fab828342f6445e57b39cf386791f3ffd2c3f3a7a2bef2d4110e04b5ec",
+      "status": "missing"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1430,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/moonshotai/kimi-k3",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "7d0e28d1973a153c4fc35d11559a4dd64f24c8eaba064c14d06cd7f1833908f2",
+      "status": "missing"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1426,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/openai/gpt-5.6-luna",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "cff5a70137b2e77ecb64634d71a69c040e304216105d33d372a92cb05e1e11cd",
+      "status": "missing"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1427,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/openai/gpt-5.6-terra",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "bc144062498fa6b6e937feeb44e8dacf0372028acc7e2dba3d9e9f1b0815ec4f",
+      "status": "missing"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1428,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/x-ai/grok-4.5",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "5e27d5221c3669616ff95ffb2b478881e4c7d1af89d16991c89ab17d8a7be38e",
+      "status": "missing"
+    },
+    {
+      "created_at": "2026-12-05T08:00:22Z",
+      "fixture_id": "pl-129055",
+      "id": 1429,
+      "k_requested": 3,
+      "lambda_away": null,
+      "lambda_home": null,
+      "manifest_hash": "551977c174425c46c1306bfe88a7abcf787ff64d56660b4f0f7ce8180b39fae8",
+      "model_id": "openrouter/z-ai/glm-5.2",
+      "n_valid_samples": 0,
+      "p_away": null,
+      "p_draw": null,
+      "p_home": null,
+      "prediction_hash": "850b2b24556fc636e04de6152ec24c3603ca0d1687a534768274f23465b87802",
+      "status": "missing"
+    }
+  ],
+  "run_id": "live-2026-27",
+  "scheme": {
+    "internal": "sha256(left_hex || right_hex) ascii bytes -> hex",
+    "leaf": "prediction_hash (sha256_hex of canonical prediction)",
+    "padding": "duplicate-last-when-odd-and-more-than-one",
+    "path_side": "R=sibling-right (parent=H(this||sib)); L=sibling-left"
+  },
+  "season": "2026-27"
+}
