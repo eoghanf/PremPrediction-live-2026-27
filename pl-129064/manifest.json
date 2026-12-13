@@ -1,31 +1,5 @@
 {
-  "committed_at": "2026-12-13T02:01:04Z",
   "fixture_id": "pl-129064",
-  "fixtures": [
-    {
-      "away_team_id": "EVE",
-      "competition": "PL",
-      "fixture_id": "pl-129064",
-      "home_team_id": "BHA",
-      "kickoff_utc": "2026-12-13T14:00:00Z",
-      "matchday": 15,
-      "season": "2026-27",
-      "venue": "American Express Stadium"
-    }
-  ],
-  "manifests": [
-    {
-      "beacon_round": 2060699,
-      "beacon_value": "1FBC3E5B8AA50372443E93EEFE4003AF63E67C281DCD224505A717E9B151D3A1EB064577AB8B1765C0B23279AA9137183024313A78C44F6C518904A72E16A583",
-      "doc_refs_json": "[{\"doc_hash\": \"a03281350d5badc4a787a4fa70e7d4562db5647fb31a8176d3e142ef324f92da\", \"team_id\": \"BHA\"}, {\"doc_hash\": \"28a2baba76ce771dd7c6f31a8b94986b240c21681f6bd5be5be9489cd27a6134\", \"team_id\": \"EVE\"}, {\"doc_hash\": \"9aff33018f603c2e299cbfe322afd9b4d3ef533a04b81c8070253d224d012d8c\", \"team_id\": \"ARS\"}, {\"doc_hash\": \"cfc47e6402246666d1f464fd1aec5ce2232ea6c868b9861461785fa3620ee65a\", \"team_id\": \"AVL\"}, {\"doc_hash\": \"e6b5064096ee7eaa74132d3e06c5c50ca6ee4af505c97670bfe0be5409feb8e4\", \"team_id\": \"BOU\"}, {\"doc_hash\": \"448eade4d06142c6f62b7549c201abe35aeae16c9e07bc0e7d20330da8e9c504\", \"team_id\": \"BRE\"}, {\"doc_hash\": \"4e2e19d21fc00af28d0ae3fa386dddcf5278c9b8f8b4574e4f532dfb0bc19c82\", \"team_id\": \"CHE\"}, {\"doc_hash\": \"aa3c3ceeb5707b5031568e89067b7f67ce376fcbcccd3b2870ca1c211c9afbf3\", \"team_id\": \"COV\"}, {\"doc_hash\": \"a13839b866d15823a787b7559c2f68294e8512c3d905d06431735d806d85dc32\", \"team_id\": \"CRY\"}, {\"doc_hash\": \"9bb90cc811c6daa43ab9d11bd6ac5d9c1f23d9f107d3faf36d544d45884ad4bf\", \"team_id\": \"FUL\"}, {\"doc_hash\": \"231ba95ec0dfdbf7a54c9eaffe93ae876b2b755d909d270659d2f50892a17686\", \"team_id\": \"HUL\"}, {\"doc_hash\": \"7fbaa7b3eba5bdd1b84ec293e4996450d16ad242f5f748d9e56e08bd2dda740e\", \"team_id\": \"LIV\"}, {\"doc_hash\": \"d973fc0d78e55d16ab9bb0581d5571b8bfb0a52a9023af693e1bd6bd2733a4a6\", \"team_id\": \"MCI\"}, {\"doc_hash\": \"4859166ed5900c05b9dc44d3af3f974be0070da17d5622c8882a84ece3c357d9\", \"team_id\": \"NEW\"}, {\"doc_hash\": \"7ebf96157e71e2cf1209141f385ce9ea9affe4fda057eb62cc9a145104eca4b1\", \"team_id\": \"NFO\"}]",
-      "fixture_id": "pl-129064",
-      "freeze_time": "2026-12-12T14:01:38Z",
-      "league_doc_hash": "789507f96cc320cdd2c14e0b3801ba74e1111b34fe5341266c4e6154c47e3c98",
-      "manifest_hash": "3af83e4a07df11d1d7dfb46bad96b2aed0ba97e8ea7470103350842335fe0e2e",
-      "storage_ref": "3af83e4a07df11d1d7dfb46bad96b2aed0ba97e8ea7470103350842335fe0e2e"
-    }
-  ],
-  "matchday_key": "PL:2026-27:15",
   "merkle_leaves": [
     {
       "leaf_index": 0,
@@ -79,10 +53,11 @@
     }
   ],
   "merkle_root": "f0d27191b7cf58d1c322223f455c21947fc6eee938587c4d91ba00096ddd3869",
-  "mode": "live",
+  "phase": "reveal",
   "predictions": [
     {
       "created_at": "2026-12-12T14:01:40Z",
+      "dispersion_json": "{\"method\": \"uniform\"}",
       "fixture_id": "pl-129064",
       "id": 1505,
       "k_requested": 1,
@@ -99,6 +74,7 @@
     },
     {
       "created_at": "2026-12-12T14:01:40Z",
+      "dispersion_json": "{\"method\": \"home_advantage_prior\"}",
       "fixture_id": "pl-129064",
       "id": 1506,
       "k_requested": 1,
@@ -115,6 +91,7 @@
     },
     {
       "created_at": "2026-12-12T14:01:55Z",
+      "dispersion_json": "{\"freeze\": \"2026-12-12T14:00:00Z\", \"home_advantage_elo\": 65.0, \"method\": \"clubelo\", \"ratings\": {}}",
       "fixture_id": "pl-129064",
       "id": 1507,
       "k_requested": 1,
@@ -131,6 +108,7 @@
     },
     {
       "created_at": "2026-12-12T14:02:13Z",
+      "dispersion_json": "{\"data_cutoff\": \"2026-12-12T14:00:00Z\", \"fit_ref\": \"21b2ac16bd13f833bbc802bd58ff63e5c5c31212035ebc23f0810f27b27c6987\", \"half_life_days\": 365.0, \"method\": \"dixonceoles\", \"model_version\": \"dc-v1\", \"n_matches\": 900, \"rho\": -0.09774649066289594}",
       "fixture_id": "pl-129064",
       "id": 1508,
       "k_requested": 1,
@@ -147,6 +125,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1527,
       "k_requested": 3,
@@ -163,6 +142,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1532,
       "k_requested": 3,
@@ -179,6 +159,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1528,
       "k_requested": 3,
@@ -195,6 +176,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1529,
       "k_requested": 3,
@@ -211,6 +193,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1530,
       "k_requested": 3,
@@ -227,6 +210,7 @@
     },
     {
       "created_at": "2026-12-13T02:01:01Z",
+      "dispersion_json": "{}",
       "fixture_id": "pl-129064",
       "id": 1531,
       "k_requested": 3,
@@ -242,12 +226,5 @@
       "status": "missing"
     }
   ],
-  "run_id": "live-2026-27",
-  "scheme": {
-    "internal": "sha256(left_hex || right_hex) ascii bytes -> hex",
-    "leaf": "prediction_hash (sha256_hex of canonical prediction)",
-    "padding": "duplicate-last-when-odd-and-more-than-one",
-    "path_side": "R=sibling-right (parent=H(this||sib)); L=sibling-left"
-  },
-  "season": "2026-27"
+  "run_id": "live-2026-27"
 }
